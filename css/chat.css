@@ -9,8 +9,9 @@
   right: 24px;
   z-index: 9990;
   display: flex;
-  align-items: center;
-  gap: 10px;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
 }
 
 .ai-chat-pill-btn {
@@ -73,22 +74,88 @@
   100% { box-shadow: 0 0 0 0 rgba(27, 117, 188, 0); }
 }
 
-/* Callout Prompt Tooltip (Desktop) */
+/* Callout Prompt Tooltip (Desktop) - 2-line Speech Bubble */
 .ai-chat-tooltip {
+  position: relative;
   background: #ffffff;
   color: #1F2937;
-  padding: 8px 14px;
-  border-radius: 20px;
-  font-size: 12px;
-  font-weight: 500;
-  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  padding: 8px 12px;
+  border-radius: 12px 12px 4px 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.04);
   border: 1px solid #E5E7EB;
-  white-space: nowrap;
-  animation: floatTooltip 3s ease-in-out infinite;
+  cursor: pointer;
   display: flex;
   align-items: center;
-  gap: 6px;
-  cursor: pointer;
+  gap: 8px;
+  max-width: 170px;
+  text-align: left;
+  animation: floatTooltip 3s ease-in-out infinite;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  user-select: none;
+}
+
+.ai-chat-tooltip:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12), 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+.ai-chat-tooltip-wave {
+  font-size: 16px;
+  line-height: 1;
+  flex-shrink: 0;
+  display: inline-block;
+  animation: waveHand 2.4s ease-in-out infinite;
+  transform-origin: 70% 70%;
+}
+
+@keyframes waveHand {
+  0%, 60%, 100% { transform: rotate(0deg); }
+  10%, 30% { transform: rotate(14deg); }
+  20% { transform: rotate(-8deg); }
+  40% { transform: rotate(10deg); }
+  50% { transform: rotate(-4deg); }
+}
+
+.ai-chat-tooltip-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.ai-chat-tooltip-title {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  color: #64748B;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.ai-chat-tooltip-action {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #1E293B;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.ai-chat-tooltip-action strong {
+  color: #135284;
+  font-weight: 700;
+}
+
+.ai-chat-tooltip::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  right: 32px;
+  width: 8px;
+  height: 8px;
+  background: #ffffff;
+  border-right: 1px solid #E5E7EB;
+  border-bottom: 1px solid #E5E7EB;
+  transform: rotate(45deg);
 }
 
 @keyframes floatTooltip {
