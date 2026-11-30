@@ -250,7 +250,7 @@ class BookingWidget {
 
   isDayFullyBooked(day) {
     if (!day) return false;
-    const slots = ['Morning', 'Afternoon', 'Evening'];
+    const slots = ['Morning', 'Afternoon'];
     return slots.every((s) => this.isSlotBooked(day, s));
   }
 
@@ -609,8 +609,7 @@ class BookingWidget {
       // Slot Buttons Rendering with Locked Availability
       const slots = [
         { name: 'Morning', time: '08:30 – 12:00' },
-        { name: 'Afternoon', time: '12:00 – 16:30' },
-        { name: 'Evening', time: '17:00 – 19:00' }
+        { name: 'Afternoon', time: '12:00 – 16:30' }
       ];
 
       let slotsHtml = '';
