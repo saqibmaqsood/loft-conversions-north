@@ -2,7 +2,7 @@
 header('Content-Type: application/json');
 header('Access-Control-Allow-Origin: *');
 
-$anotherLevelDir = dirname(__DIR__, 2) . '/Another Level Loft Conversion';
+$anotherLevelDir = (is_dir(dirname(__DIR__, 2) . "/anotherlevelloftconversions.co.uk") ? dirname(__DIR__, 2) . "/anotherlevelloftconversions.co.uk" : dirname(__DIR__, 2) . "/Another Level Loft Conversion");
 require_once $anotherLevelDir . '/panel/includes/db.php';
 
 try {

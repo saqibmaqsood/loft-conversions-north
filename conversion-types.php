@@ -9,40 +9,40 @@ $schemaJson = json_encode([
     "@type" => "ItemList",
     "name" => "Loft conversion types",
     "itemListElement" => [
-        ["@type" => "ListItem", "position" => 1, "name" => "Velux loft conversion", "url" => "/velux-conversion.php"],
-        ["@type" => "ListItem", "position" => 2, "name" => "Rear dormer loft conversion", "url" => "/rear-dormer-conversion.php"],
-        ["@type" => "ListItem", "position" => 3, "name" => "Hip-to-gable loft conversion", "url" => "/hip-to-gable-conversion.php"],
-        ["@type" => "ListItem", "position" => 4, "name" => "Hip-end dormer loft conversion", "url" => "/hip-end-dormer-conversion.php"],
-        ["@type" => "ListItem", "position" => 5, "name" => "Wrap around loft conversion", "url" => "/wrap-around-conversion.php"]
+        ["@type" => "ListItem", "position" => 1, "name" => "Velux loft conversion", "url" => "/velux-conversion"],
+        ["@type" => "ListItem", "position" => 2, "name" => "Rear dormer loft conversion", "url" => "/rear-dormer-conversion"],
+        ["@type" => "ListItem", "position" => 3, "name" => "Hip-to-gable loft conversion", "url" => "/hip-to-gable-conversion"],
+        ["@type" => "ListItem", "position" => 4, "name" => "Hip-end dormer loft conversion", "url" => "/hip-end-dormer-conversion"],
+        ["@type" => "ListItem", "position" => 5, "name" => "Wrap around loft conversion", "url" => "/wrap-around-conversion"]
     ]
 ], JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
 
 $comparisonRows = [
     [
         'name' => 'Velux', 'price' => '6–8 weeks on site', 'weeks' => '6–8 weeks', 'area' => 'Existing footprint',
-        'planning' => 'Rarely needed', 'ok' => true, 'suits' => 'Properties with 2.2m+ natural apex clearance', 'href' => 'velux-conversion.php'
+        'planning' => 'Rarely needed', 'ok' => true, 'suits' => 'Properties with 2.2m+ natural apex clearance', 'href' => 'velux-conversion'
     ],
     [
         'name' => 'Rear Dormer', 'price' => '8 weeks on site', 'weeks' => '8 weeks', 'area' => '28–32 m²',
-        'planning' => 'Rarely needed', 'ok' => true, 'suits' => 'Mid-terraces and semi-detached homes seeking maximum standing volume', 'href' => 'rear-dormer-conversion.php'
+        'planning' => 'Rarely needed', 'ok' => true, 'suits' => 'Mid-terraces and semi-detached homes seeking maximum standing volume', 'href' => 'rear-dormer-conversion'
     ],
     [
         'name' => 'Hip-to-Gable', 'price' => '8–10 weeks on site', 'weeks' => '8–10 weeks', 'area' => '25–28 m²',
-        'planning' => 'Rarely needed', 'ok' => true, 'suits' => '1930s semis, detached houses and hipped end-terraces', 'href' => 'hip-to-gable-conversion.php'
+        'planning' => 'Rarely needed', 'ok' => true, 'suits' => '1930s semis, detached houses and hipped end-terraces', 'href' => 'hip-to-gable-conversion'
     ],
     [
         'name' => 'Hip-End Dormer', 'price' => '6–8 weeks on site', 'weeks' => '6–8 weeks', 'area' => '24–28 m²',
-        'planning' => 'Sometimes', 'ok' => true, 'suits' => 'Hipped properties where preserving the street profile is priority', 'href' => 'hip-end-dormer-conversion.php'
+        'planning' => 'Sometimes', 'ok' => true, 'suits' => 'Hipped properties where preserving the street profile is priority', 'href' => 'hip-end-dormer-conversion'
     ],
     [
         'name' => 'Wrap Around', 'price' => '8–10 weeks on site', 'weeks' => '8–10 weeks', 'area' => '40–46 m²',
-        'planning' => 'Often needed', 'ok' => false, 'suits' => 'Larger semis and period additions requiring multi-room family suites', 'href' => 'wrap-around-conversion.php'
+        'planning' => 'Often needed', 'ok' => false, 'suits' => 'Larger semis and period additions requiring multi-room family suites', 'href' => 'wrap-around-conversion'
     ]
 ];
 
 $detailedTypes = [
     [
-        'num' => '01', 'name' => 'Velux', 'price' => '6–8 weeks on site', 'href' => 'velux-conversion.php',
+        'num' => '01', 'name' => 'Velux', 'price' => '6–8 weeks on site', 'href' => 'velux-conversion',
         'glyph' => 'M6 30V15L24 4l18 11v15zM17 12l6 4M15 15l6 4',
         'meta' => '6–8 weeks on site',
         'body' => 'Flush-mounted rooflights are installed directly into your current pitch without modifying the existing roofline. As our fastest turnaround build, this option delivers substantial daylight and ventilation with minimal planning constraints.',
@@ -53,7 +53,7 @@ $detailedTypes = [
         ]
     ],
     [
-        'num' => '02', 'name' => 'Rear Dormer', 'price' => '8 weeks on site', 'href' => 'rear-dormer-conversion.php',
+        'num' => '02', 'name' => 'Rear Dormer', 'price' => '8 weeks on site', 'href' => 'rear-dormer-conversion',
         'glyph' => 'M6 30V15L24 4l18 11v15zM16 30v-12h16v12M16 18h16',
         'meta' => '8 weeks · 28–32 m²',
         'body' => 'An engineered vertical box structure extended across the rear roof slope. This design maximizes usable floor space by providing vertical walls and standard ceiling heights where pitched eaves would normally restrict movement.',
@@ -64,7 +64,7 @@ $detailedTypes = [
         ]
     ],
     [
-        'num' => '03', 'name' => 'Hip-to-Gable', 'price' => '8–10 weeks on site', 'href' => 'hip-to-gable-conversion.php',
+        'num' => '03', 'name' => 'Hip-to-Gable', 'price' => '8–10 weeks on site', 'href' => 'hip-to-gable-conversion',
         'glyph' => 'M4 30V13h16L34 5l6 4v21zM4 13h16V30',
         'meta' => '8–10 weeks · 25–28 m²',
         'body' => 'The sloping hipped side roof is extended vertically into a robust gable wall. Beyond adding interior floor area, this structural alteration provides the essential headspace required to position a compliant, comfortable permanent staircase.',
@@ -75,7 +75,7 @@ $detailedTypes = [
         ]
     ],
     [
-        'num' => '04', 'name' => 'Hip-End Dormer', 'price' => '6–8 weeks on site', 'href' => 'hip-end-dormer-conversion.php',
+        'num' => '04', 'name' => 'Hip-End Dormer', 'price' => '6–8 weeks on site', 'href' => 'hip-end-dormer-conversion',
         'glyph' => 'M6 30l6-14h24l6 14zM16 30v-8h12v8M16 22h12',
         'meta' => '6–8 weeks · 24–28 m²',
         'body' => 'A discreet dormer extension built into the hip end rather than the main rear slope. It offers an elegant balance: securing generous internal headroom while keeping the original architectural silhouette intact.',
@@ -86,7 +86,7 @@ $detailedTypes = [
         ]
     ],
     [
-        'num' => '05', 'name' => 'Wrap Around', 'price' => '8–10 weeks on site', 'href' => 'wrap-around-conversion.php',
+        'num' => '05', 'name' => 'Wrap Around', 'price' => '8–10 weeks on site', 'href' => 'wrap-around-conversion',
         'glyph' => 'M4 30V12h14L32 4l8 5v21zM4 12h14v18M18 30v-9h14v9',
         'meta' => '8–10 weeks · 40–46 m²',
         'body' => 'A dual-aspect extension integrating a hip-to-gable elevation with an expansive rear box dormer. This configuration represents our largest conversion footprint, easily providing two double bedrooms and a luxury bathroom.',
@@ -111,7 +111,7 @@ include 'includes/header.php';
           <!-- Embedded Breadcrumb & Badge -->
           <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px">
             <nav aria-label="Breadcrumb" class="breadcrumb-inline">
-              <a href="index.php">Home</a>
+              <a href="/">Home</a>
               <span class="crumb-sep">/</span>
               <span class="crumb-current" aria-current="page">Conversion Types</span>
             </nav>
@@ -430,7 +430,7 @@ include 'includes/header.php';
             <h2 id="prop-h" class="heading-h2" style="max-width:24ch;margin:12px 0 0">Or start from the house instead.</h2>
           </div>
           <div class="prop-header-actions" style="display:flex;align-items:center;gap:12px">
-            <a href="property-types.php" class="btn-secondary prop-all-btn" style="padding:10px 18px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:6px">
+            <a href="property-types" class="btn-secondary prop-all-btn" style="padding:10px 18px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:6px">
               <span>All property types</span>
               <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>
@@ -445,7 +445,7 @@ include 'includes/header.php';
           </div>
         </div>
         <div class="house-types-grid">
-          <a href="terrace-property.php" class="house-type-card">
+          <a href="terrace-property" class="house-type-card">
             <div>
               <div style="width:52px;height:36px;display:flex;align-items:center;justify-content:center;background:#F5F5F3;border:1px solid #EDEDE8;border-radius:4px;margin-bottom:14px">
                 <svg viewBox="0 0 48 32" width="38" height="24" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 30V14l10-8 10 8v16M24 30V14l10-8 10 8v16M14 30v-8h10v8"></path></svg>
@@ -460,7 +460,7 @@ include 'includes/header.php';
             </div>
           </a>
 
-          <a href="semi-detached-property.php" class="house-type-card">
+          <a href="semi-detached-property" class="house-type-card">
             <div>
               <div style="width:52px;height:36px;display:flex;align-items:center;justify-content:center;background:#F5F5F3;border:1px solid #EDEDE8;border-radius:4px;margin-bottom:14px">
                 <svg viewBox="0 0 48 32" width="38" height="24" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M8 30V13l12-9 12 9v17M20 30V13M14 30v-7h12v7"></path></svg>
@@ -475,7 +475,7 @@ include 'includes/header.php';
             </div>
           </a>
 
-          <a href="detached-property.php" class="house-type-card">
+          <a href="detached-property" class="house-type-card">
             <div>
               <div style="width:52px;height:36px;display:flex;align-items:center;justify-content:center;background:#F5F5F3;border:1px solid #EDEDE8;border-radius:4px;margin-bottom:14px">
                 <svg viewBox="0 0 48 32" width="38" height="24" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M8 30V14l16-10 16 10v16zM19 30v-8h10v8"></path></svg>
@@ -490,7 +490,7 @@ include 'includes/header.php';
             </div>
           </a>
 
-          <a href="bungalow-property.php" class="house-type-card">
+          <a href="bungalow-property" class="house-type-card">
             <div>
               <div style="width:52px;height:36px;display:flex;align-items:center;justify-content:center;background:#F5F5F3;border:1px solid #EDEDE8;border-radius:4px;margin-bottom:14px">
                 <svg viewBox="0 0 48 32" width="38" height="24" fill="none" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 30V18l20-12 20 12v12zM18 30v-7h12v7"></path></svg>

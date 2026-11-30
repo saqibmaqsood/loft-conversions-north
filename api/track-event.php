@@ -8,7 +8,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     exit;
 }
 
-$anotherLevelDir = dirname(__DIR__, 2) . '/Another Level Loft Conversion';
+$anotherLevelDir = (is_dir(dirname(__DIR__, 2) . "/anotherlevelloftconversions.co.uk") ? dirname(__DIR__, 2) . "/anotherlevelloftconversions.co.uk" : dirname(__DIR__, 2) . "/Another Level Loft Conversion");
 require_once $anotherLevelDir . '/panel/includes/db.php';
 
 $input = json_decode(file_get_contents('php://input'), true);

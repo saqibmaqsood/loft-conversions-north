@@ -6,7 +6,7 @@
  */
 
 if (!function_exists('getDB')) {
-    $alPanelDb = dirname(__DIR__, 2) . "/Another Level Loft Conversion/panel/includes/db.php";
+    $alPanelDb = (is_dir(dirname(__DIR__, 2) . "/anotherlevelloftconversions.co.uk") ? dirname(__DIR__, 2) . "/anotherlevelloftconversions.co.uk" : dirname(__DIR__, 2) . "/Another Level Loft Conversion") . "/panel/includes/db.php";
     if (file_exists($alPanelDb)) {
         require_once $alPanelDb;
     }

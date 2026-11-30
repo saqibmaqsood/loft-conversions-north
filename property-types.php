@@ -9,42 +9,42 @@ $schemaJson = json_encode([
     "@type" => "ItemList",
     "name" => "Loft conversions by property type",
     "itemListElement" => [
-        ["@type" => "ListItem", "position" => 1, "name" => "Terraced house loft conversion", "url" => "/terrace-property.php"],
-        ["@type" => "ListItem", "position" => 2, "name" => "Semi-detached loft conversion", "url" => "/semi-detached-property.php"],
-        ["@type" => "ListItem", "position" => 3, "name" => "Detached house loft conversion", "url" => "/detached-property.php"],
-        ["@type" => "ListItem", "position" => 4, "name" => "Bungalow loft conversion", "url" => "/bungalow-property.php"]
+        ["@type" => "ListItem", "position" => 1, "name" => "Terraced house loft conversion", "url" => "/terrace-property"],
+        ["@type" => "ListItem", "position" => 2, "name" => "Semi-detached loft conversion", "url" => "/semi-detached-property"],
+        ["@type" => "ListItem", "position" => 3, "name" => "Detached house loft conversion", "url" => "/detached-property"],
+        ["@type" => "ListItem", "position" => 4, "name" => "Bungalow loft conversion", "url" => "/bungalow-property"]
     ]
 ], JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
 
 $propertyRows = [
     [
         'name' => 'Terrace', 'volume' => '40m³', 'adjoining' => 'Both sides', 'route' => 'Rear dormer',
-        'price' => '8 weeks', 'ruledOut' => 'Wrap around, hip-to-gable (mid-terrace)', 'href' => 'terrace-property.php'
+        'price' => '8 weeks', 'ruledOut' => 'Wrap around, hip-to-gable (mid-terrace)', 'href' => 'terrace-property'
     ],
     [
         'name' => 'Semi-detached', 'volume' => '50m³', 'adjoining' => 'One side', 'route' => 'Hip-to-gable',
-        'price' => '6–8 weeks', 'ruledOut' => 'Nothing, if the volume allows', 'href' => 'semi-detached-property.php'
+        'price' => '6–8 weeks', 'ruledOut' => 'Nothing, if the volume allows', 'href' => 'semi-detached-property'
     ],
     [
         'name' => 'Detached', 'volume' => '50m³', 'adjoining' => 'None', 'route' => 'Hip-to-gable',
-        'price' => '6–10 weeks', 'ruledOut' => 'Both hips plus a dormer — over 50m³', 'href' => 'detached-property.php'
+        'price' => '6–10 weeks', 'ruledOut' => 'Both hips plus a dormer — over 50m³', 'href' => 'detached-property'
     ],
     [
         'name' => 'Bungalow', 'volume' => '50m³', 'adjoining' => 'Usually none', 'route' => 'Dormer / Velux',
-        'price' => '3–4 weeks', 'ruledOut' => 'Anything, if the pitch is too shallow', 'href' => 'bungalow-property.php'
+        'price' => '3–4 weeks', 'ruledOut' => 'Anything, if the pitch is too shallow', 'href' => 'bungalow-property'
     ]
 ];
 
 $detailedProperties = [
     [
-        'num' => '01', 'name' => 'Terrace', 'volume' => '40m³', 'href' => 'terrace-property.php',
+        'num' => '01', 'name' => 'Terrace', 'volume' => '40m³', 'href' => 'terrace-property',
         'meta' => '8 weeks · 28–32 m² typical',
         'glyph' => 'M4 30V14l10-8 10 8v16M24 30V14l10-8 10 8v16M14 30v-8h10v8',
         'body' => 'A terrace has the smallest volume allowance of any property type, no hip to square off, and neighbours on both sides. That narrows the design to the rear slope — but within 40m³ a full-width rear dormer still delivers two rooms at full standing height.',
         'options' => [
-            ['name' => 'Rear Dormer', 'price' => 'from £48,000', 'href' => 'rear-dormer-conversion.php'],
-            ['name' => 'Velux', 'price' => 'from £24,000', 'href' => 'velux-conversion.php'],
-            ['name' => 'Hip-to-Gable', 'price' => 'from £55,000', 'href' => 'hip-to-gable-conversion.php']
+            ['name' => 'Rear Dormer', 'price' => 'from £48,000', 'href' => 'rear-dormer-conversion'],
+            ['name' => 'Velux', 'price' => 'from £24,000', 'href' => 'velux-conversion'],
+            ['name' => 'Hip-to-Gable', 'price' => 'from £55,000', 'href' => 'hip-to-gable-conversion']
         ],
         'points' => [
             'Building Control compliance and certified structural calculations included',
@@ -53,15 +53,15 @@ $detailedProperties = [
         ]
     ],
     [
-        'num' => '02', 'name' => 'Semi-detached', 'volume' => '50m³', 'href' => 'semi-detached-property.php',
+        'num' => '02', 'name' => 'Semi-detached', 'volume' => '50m³', 'href' => 'semi-detached-property',
         'meta' => '6–8 weeks · 40 m² typical',
         'glyph' => 'M8 30V13l12-9 12 9v17M20 30V13M14 30v-7h12v7',
         'body' => 'The most converted house in the North West and the most flexible. A 50m³ allowance and a hipped side roof mean every conversion type is on the table — from a three-week rooflight room to a wrap around with two bedrooms and a bathroom.',
         'options' => [
-            ['name' => 'Rear Dormer', 'price' => 'from £48,000', 'href' => 'rear-dormer-conversion.php'],
-            ['name' => 'Hip-to-Gable', 'price' => 'from £55,000', 'href' => 'hip-to-gable-conversion.php'],
-            ['name' => 'Wrap Around', 'price' => 'from £55,000', 'href' => 'wrap-around-conversion.php'],
-            ['name' => 'Velux', 'price' => 'from £24,000', 'href' => 'velux-conversion.php']
+            ['name' => 'Rear Dormer', 'price' => 'from £48,000', 'href' => 'rear-dormer-conversion'],
+            ['name' => 'Hip-to-Gable', 'price' => 'from £55,000', 'href' => 'hip-to-gable-conversion'],
+            ['name' => 'Wrap Around', 'price' => 'from £55,000', 'href' => 'wrap-around-conversion'],
+            ['name' => 'Velux', 'price' => 'from £24,000', 'href' => 'velux-conversion']
         ],
         'points' => [
             'Generous width allows a full master bedroom with dedicated en-suite',
@@ -70,15 +70,15 @@ $detailedProperties = [
         ]
     ],
     [
-        'num' => '03', 'name' => 'Detached', 'volume' => '50m³', 'href' => 'detached-property.php',
+        'num' => '03', 'name' => 'Detached', 'volume' => '50m³', 'href' => 'detached-property',
         'meta' => '6–10 weeks · 25–46 m² typical',
         'glyph' => 'M8 30V14l16-10 16 10v16zM19 30v-8h10v8',
         'body' => 'Hips on both sides, a 50m³ allowance and complete structural independence. Detached houses give the most design freedom of any property type — and the fewest reasons for a conversion to end up compromised.',
         'options' => [
-            ['name' => 'Rear Dormer', 'price' => 'from £48,000', 'href' => 'rear-dormer-conversion.php'],
-            ['name' => 'Hip-to-Gable', 'price' => 'from £55,000', 'href' => 'hip-to-gable-conversion.php'],
-            ['name' => 'Wrap Around', 'price' => 'from £55,000', 'href' => 'wrap-around-conversion.php'],
-            ['name' => 'Hip-End Dormer', 'price' => 'from £40,000', 'href' => 'hip-end-dormer-conversion.php']
+            ['name' => 'Rear Dormer', 'price' => 'from £48,000', 'href' => 'rear-dormer-conversion'],
+            ['name' => 'Hip-to-Gable', 'price' => 'from £55,000', 'href' => 'hip-to-gable-conversion'],
+            ['name' => 'Wrap Around', 'price' => 'from £55,000', 'href' => 'wrap-around-conversion'],
+            ['name' => 'Hip-End Dormer', 'price' => 'from £40,000', 'href' => 'hip-end-dormer-conversion']
         ],
         'points' => [
             'Independent external scaffold access with zero disturbance to your living areas',
@@ -87,13 +87,13 @@ $detailedProperties = [
         ]
     ],
     [
-        'num' => '04', 'name' => 'Bungalow', 'volume' => '50m³', 'href' => 'bungalow-property.php',
+        'num' => '04', 'name' => 'Bungalow', 'volume' => '50m³', 'href' => 'bungalow-property',
         'meta' => '3–4 weeks · 25–35 m² typical',
         'glyph' => 'M4 30V18l20-12 20 12v12zM18 30v-7h12v7',
         'body' => 'A bungalow roof is usually shallow, so headroom decides everything. Where there is height a rear dormer or Velux conversion delivers a spacious bedroom or suite without raising the roof line.',
         'options' => [
-            ['name' => 'Rear Dormer', 'price' => 'from £50,000', 'href' => 'rear-dormer-conversion.php'],
-            ['name' => 'Velux', 'price' => 'from £24,000', 'href' => 'velux-conversion.php']
+            ['name' => 'Rear Dormer', 'price' => 'from £50,000', 'href' => 'rear-dormer-conversion'],
+            ['name' => 'Velux', 'price' => 'from £24,000', 'href' => 'velux-conversion']
         ],
         'points' => [
             'Chalet bungalows often already have the 2.2m needed, so price a dormer first',
@@ -123,7 +123,7 @@ include 'includes/header.php';
           <!-- Embedded Breadcrumb & Badge -->
           <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px">
             <nav aria-label="Breadcrumb" class="breadcrumb-inline">
-              <a href="index.php">Home</a>
+              <a href="/">Home</a>
               <span class="crumb-sep">/</span>
               <span class="crumb-current" aria-current="page">Property Types</span>
             </nav>
@@ -457,7 +457,7 @@ include 'includes/header.php';
             <h2 id="types-h" class="heading-h2" style="max-width:24ch;margin:12px 0 0">Or start from the conversion type.</h2>
           </div>
           <div class="byconv-header-actions" style="display:flex;align-items:center;gap:12px">
-            <a href="conversion-types.php" class="btn-secondary byconv-all-btn" style="padding:10px 18px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:6px">
+            <a href="conversion-types" class="btn-secondary byconv-all-btn" style="padding:10px 18px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:6px">
               <span>All conversion types</span>
               <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>
@@ -472,7 +472,7 @@ include 'includes/header.php';
           </div>
         </div>
         <div class="byconv-types-grid">
-          <a href="velux-conversion.php" class="byconv-type-card">
+          <a href="velux-conversion" class="byconv-type-card">
             <div>
               <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:6px">
                 <h3 style="font-family:Newsreader,Georgia,serif;font-size:22px;line-height:1.15;margin:0;color:#1A1A1A;font-weight:400">Velux</h3>
@@ -484,7 +484,7 @@ include 'includes/header.php';
               <span style="color:#135284">£24,000</span><span style="color:#8A8A82">•</span><span style="color:#6B6B6B">3 wks</span>
             </div>
           </a>
-          <a href="rear-dormer-conversion.php" class="byconv-type-card">
+          <a href="rear-dormer-conversion" class="byconv-type-card">
             <div>
               <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:6px">
                 <h3 style="font-family:Newsreader,Georgia,serif;font-size:22px;line-height:1.15;margin:0;color:#1A1A1A;font-weight:400">Rear Dormer</h3>
@@ -496,7 +496,7 @@ include 'includes/header.php';
               <span style="color:#135284">£50,000</span><span style="color:#8A8A82">•</span><span style="color:#6B6B6B">8 wks</span>
             </div>
           </a>
-          <a href="hip-to-gable-conversion.php" class="byconv-type-card">
+          <a href="hip-to-gable-conversion" class="byconv-type-card">
             <div>
               <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:6px">
                 <h3 style="font-family:Newsreader,Georgia,serif;font-size:22px;line-height:1.15;margin:0;color:#1A1A1A;font-weight:400">Hip-to-Gable</h3>
@@ -508,7 +508,7 @@ include 'includes/header.php';
               <span style="color:#135284">£55,000</span><span style="color:#8A8A82">•</span><span style="color:#6B6B6B">8–10 wks</span>
             </div>
           </a>
-          <a href="hip-end-dormer-conversion.php" class="byconv-type-card">
+          <a href="hip-end-dormer-conversion" class="byconv-type-card">
             <div>
               <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:6px">
                 <h3 style="font-family:Newsreader,Georgia,serif;font-size:22px;line-height:1.15;margin:0;color:#1A1A1A;font-weight:400">Hip-End Dormer</h3>
@@ -520,7 +520,7 @@ include 'includes/header.php';
               <span style="color:#135284">£40,000</span><span style="color:#8A8A82">•</span><span style="color:#6B6B6B">6–8 wks</span>
             </div>
           </a>
-          <a href="wrap-around-conversion.php" class="byconv-type-card">
+          <a href="wrap-around-conversion" class="byconv-type-card">
             <div>
               <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:6px">
                 <h3 style="font-family:Newsreader,Georgia,serif;font-size:22px;line-height:1.15;margin:0;color:#1A1A1A;font-weight:400">Wrap Around</h3>
