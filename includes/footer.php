@@ -125,7 +125,7 @@ $badges = ['VELUX Certified', 'Gas Safe', 'NIC EIC', 'Checkatrade'];
 
 </div><!-- End page-wrapper -->
 
-<?php include_once __DIR__ . '/chat-widget'; ?>
+<?php include_once __DIR__ . '/chat-widget.php'; ?>
 
 </body>
 </html>
