@@ -27,7 +27,10 @@ $navItems = [
 $gaMeasurementId = '';
 $gtmContainerId = '';
 try {
-    $sqlitePath = __DIR__ . '/../data/database.sqlite';
+    $alDir = is_dir(dirname(__DIR__, 2) . '/anotherlevelloftconversions.co.uk')
+        ? dirname(__DIR__, 2) . '/anotherlevelloftconversions.co.uk'
+        : dirname(__DIR__, 2) . '/Another Level Loft Conversion';
+    $sqlitePath = $alDir . '/data/database.sqlite';
     if (file_exists($sqlitePath)) {
         $dbConn = new PDO("sqlite:" . $sqlitePath, null, null, [
             PDO::ATTR_ERRMODE => PDO::ERRMODE_SILENT,
