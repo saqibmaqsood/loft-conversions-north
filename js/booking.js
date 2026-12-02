@@ -268,8 +268,8 @@ class BookingWidget {
         errors.step2 = s.postcodeError || 'This postcode was not found in the UK National database.';
       } else if (!s.address || !s.address.trim()) {
         errors.step2 = 'Please enter your house number & street address to proceed.';
-      } else if (!s.notSure && !s.height.trim()) {
-        errors.step2 = 'Add a rough loft height, or tick "I\u2019m not sure".';
+      } else if (!s.height || !s.height.trim()) {
+        errors.step2 = 'Please enter your approximate loft height (e.g. 2.4m).';
       }
     } else if (s.step === 3) {
       if (!s.day || !s.slot) {
@@ -534,30 +534,19 @@ class BookingWidget {
             <!-- Row 1, Col 2: Loft height -->
             <label class="booking-step2-item-height" style="display:block">
               <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;min-height:22px">
-                <span style="font-size:13px;font-weight:600;letter-spacing:.02em">Loft height</span>
-                <span style="font-size:11px;color:#718096;font-weight:500">Approximate</span>
+                <span style="font-size:13px;font-weight:600;letter-spacing:.02em">Loft height *</span>
+                <span style="font-size:11px;color:#718096;font-weight:500">Min 2.2m floor to ridge</span>
               </div>
-              <input type="text" class="form-input-base input-height" value="${s.height}" ${s.notSure ? 'disabled' : ''} placeholder="e.g. 2.4m" />
+              <input type="text" class="form-input-base input-height" value="${s.height}" placeholder="e.g. 2.4m" required />
             </label>
 
-            <!-- Row 2, Col 1: House number & street address -->
-            <label class="booking-step2-item-address" style="display:block">
+            <!-- Row 2: House number & street address spanning full width -->
+            <label class="booking-step2-item-address" style="display:block;grid-column:1 / -1">
               <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;min-height:22px">
                 <span style="font-size:13px;font-weight:600;letter-spacing:.02em">House number &amp; street address *</span>
               </div>
               <input type="text" class="form-input-base input-address" value="${s.address}" placeholder="e.g. 14 Victoria Road" autocomplete="street-address" required />
             </label>
-
-            <!-- Row 2, Col 2: I'm not sure (Amny Samny with House number) -->
-            <div class="booking-step2-item-notsure">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;min-height:22px">
-                <span style="font-size:12.5px;font-weight:600;letter-spacing:.01em;color:#555555">Measure floor to ridge beam (2.2m min)</span>
-              </div>
-              <button type="button" class="not-sure-btn ${s.notSure ? 'active' : ''}" aria-pressed="${s.notSure}">
-                <span class="not-sure-check"></span>
-                <span style="font-size:14px;font-weight:500;text-align:left">I'm not sure &mdash; measure it on the survey</span>
-              </button>
-            </div>
           </div>
           <div class="form-error">${s.errors.step2 || ''}</div>
         </div>
