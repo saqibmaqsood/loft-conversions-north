@@ -804,7 +804,7 @@ include 'includes/header.php';
         <div class="promise-header" style="display:flex;flex-wrap:wrap;gap:20px;align-items:flex-end;justify-content:space-between;margin-bottom:44px">
           <div>
             <span class="section-label-light">The Loft Conversions North Promise</span>
-            <h2 id="guar-h" class="heading-h2" style="color:#FFFFFF;max-width:24ch">Guaranteed Fixed Pricing with Zero Upfront Risk.</h2>
+            <h2 id="guar-h" class="heading-h2" style="color:#FFFFFF;max-width:24ch">Guaranteed Fixed-Price Written Quotes.</h2>
           </div>
           <p class="promise-header-desc" style="font-size:14px;line-height:1.6;color:#B8B8B0;margin:0;max-width:34ch">Every quote is a fixed-price written contract that never moves once signed. Staged payments on Building Control completion milestones.</p>
         </div>
@@ -841,7 +841,7 @@ include 'includes/header.php';
               Ready to explore what's possible for your loft?
             </h3>
             <p class="promise-cta-sub" style="font-size:13.5px;line-height:1.55;color:#B8B8B0;margin:0">
-              Get an accurate fixed quote &amp; bespoke 3D layout from our senior surveyor — without paying a penny upfront.
+              Get an accurate fixed-price written quote &amp; expert layout advice from our senior surveyor &mdash; 100% free consultation.
             </p>
           </div>
           <div class="promise-cta-action" style="display:flex;align-items:center">
